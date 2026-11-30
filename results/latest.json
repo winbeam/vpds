@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-11-29T02:16:42Z",
- "generated_date_kst": "2026-11-29",
+ "generated_at_utc": "2026-11-30T02:45:52Z",
+ "generated_date_kst": "2026-11-30",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -10,7 +10,7 @@
  },
  "markets": {
   "KR": {
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "scanned": 350,
    "stale_excluded": 0,
    "hits": [],
@@ -25,17 +25,17 @@
      "market": "KOSPI",
      "currency": "KRW",
      "yf": "004990.KS",
-     "as_of": "2026-11-27",
-     "window_start": "2026-11-02",
-     "close": 21750.0,
-     "base_close": 21550.0,
-     "price_chg_20d": 0.00928,
-     "vol_ratio": 2.575,
-     "avg_vol_20": 297187.0,
-     "avg_vol_60": 115429.0,
-     "avg_turnover_20": 6564308035.0,
+     "as_of": "2026-11-30",
+     "window_start": "2026-11-03",
+     "close": 22100.0,
+     "base_close": 22400.0,
+     "price_chg_20d": -0.01339,
+     "vol_ratio": 2.556,
+     "avg_vol_20": 294947.0,
+     "avg_vol_60": 115402.0,
+     "avg_turnover_20": 6513270885.0,
      "range_20d": 0.11374,
-     "max_day_share": 0.61,
+     "max_day_share": 0.6146,
      "days_over_2x": 2
     },
     {
@@ -48,48 +48,25 @@
      "market": "KOSDAQ",
      "currency": "KRW",
      "yf": "399720.KQ",
-     "as_of": "2026-11-27",
-     "window_start": "2026-11-02",
-     "close": 32450.0,
-     "base_close": 32900.0,
-     "price_chg_20d": -0.01368,
-     "vol_ratio": 2.436,
-     "avg_vol_20": 234851.0,
-     "avg_vol_60": 96402.0,
-     "avg_turnover_20": 8413791592.0,
+     "as_of": "2026-11-30",
+     "window_start": "2026-11-03",
+     "close": 33800.0,
+     "base_close": 33700.0,
+     "price_chg_20d": 0.00297,
+     "vol_ratio": 2.51,
+     "avg_vol_20": 236622.0,
+     "avg_vol_60": 94280.0,
+     "avg_turnover_20": 8473761032.0,
      "range_20d": 0.6835,
-     "max_day_share": 0.3501,
+     "max_day_share": 0.3475,
      "days_over_2x": 5
-    },
-    {
-     "ticker": "030530",
-     "name": "원익홀딩스",
-     "sector": "",
-     "index": [
-      "KOSDAQ150"
-     ],
-     "market": "KOSDAQ",
-     "currency": "KRW",
-     "yf": "030530.KQ",
-     "as_of": "2026-11-27",
-     "window_start": "2026-11-02",
-     "close": 28700.0,
-     "base_close": 29500.0,
-     "price_chg_20d": -0.02712,
-     "vol_ratio": 2.408,
-     "avg_vol_20": 4772504.0,
-     "avg_vol_60": 1982329.0,
-     "avg_turnover_20": 148750212810.0,
-     "range_20d": 0.57143,
-     "max_day_share": 0.1178,
-     "days_over_2x": 11
     }
    ],
    "universe_source": "KRX 지수 구성종목 (pykrx)",
    "universe_count": 351,
    "warnings": [],
    "price_coverage": 351,
-   "elapsed_sec": 33.7
+   "elapsed_sec": 33.5
   },
   "US": {
    "as_of": "2026-11-27",
@@ -126,7 +103,7 @@
    "universe_count": 518,
    "warnings": [],
    "price_coverage": 518,
-   "elapsed_sec": 35.8
+   "elapsed_sec": 37.1
   }
  },
  "errors": [],
@@ -135,7 +112,7 @@
   "[KR] pykrx KOSPI200 201",
   "[KR] pykrx KOSDAQ150 150",
   "[KR] yfinance 351/351",
-  "[KR] as_of 2026-11-27 scanned 350 (stale 0) hits 0 near 3",
+  "[KR] as_of 2026-11-30 scanned 350 (stale 0) hits 0 near 2",
   "[US] S&P500 503",
   "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
   "[US] Nasdaq-100 via _ndx_nasdaq_api: 101",
