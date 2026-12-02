@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-01T10:00:01Z",
- "generated_date_kst": "2026-12-01",
+ "generated_at_utc": "2026-12-02T16:52:07Z",
+ "generated_date_kst": "2026-12-03",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -29,12 +29,12 @@
      "close": 9740.0,
      "base_close": 9940.0,
      "price_chg_20d": -0.02012,
-     "vol_ratio": 3.38,
-     "avg_vol_20": 1211927.0,
+     "vol_ratio": 3.381,
+     "avg_vol_20": 1212252.0,
      "avg_vol_60": 358599.0,
-     "avg_turnover_20": 12919373192.0,
+     "avg_turnover_20": 12922535770.0,
      "range_20d": 0.28465,
-     "max_day_share": 0.2213,
+     "max_day_share": 0.2215,
      "days_over_2x": 11,
      "spark_close": [
       9780.0,
@@ -198,7 +198,7 @@
       709714.0,
       1053223.0,
       953133.0,
-      5364243.0
+      5370737.0
      ],
      "spark_dates": [
       "2026-08-05",
@@ -300,12 +300,12 @@
      "close": 22350.0,
      "base_close": 22300.0,
      "price_chg_20d": 0.00224,
-     "vol_ratio": 2.64,
-     "avg_vol_20": 302326.0,
+     "vol_ratio": 2.638,
+     "avg_vol_20": 302072.0,
      "avg_vol_60": 114497.0,
-     "avg_turnover_20": 6680732402.0,
+     "avg_turnover_20": 6675055502.0,
      "range_20d": 0.11374,
-     "max_day_share": 0.5996,
+     "max_day_share": 0.6001,
      "days_over_2x": 2
     }
    ],
@@ -313,12 +313,12 @@
    "universe_count": 351,
    "warnings": [],
    "price_coverage": 351,
-   "elapsed_sec": 50.3
+   "elapsed_sec": 33.3
   },
   "US": {
-   "as_of": "2026-11-30",
-   "scanned": 516,
-   "stale_excluded": 1,
+   "as_of": "2026-12-02",
+   "scanned": 515,
+   "stale_excluded": 2,
    "hits": [],
    "near": [
     {
@@ -331,25 +331,25 @@
      "market": "US",
      "currency": "USD",
      "yf": "REG",
-     "as_of": "2026-11-30",
-     "window_start": "2026-11-02",
-     "close": 73.87,
-     "base_close": 74.59,
-     "price_chg_20d": -0.00965,
-     "vol_ratio": 2.006,
-     "avg_vol_20": 2480850.0,
-     "avg_vol_60": 1236910.0,
-     "avg_turnover_20": 185706574.0,
+     "as_of": "2026-12-02",
+     "window_start": "2026-11-04",
+     "close": 74.25,
+     "base_close": 75.17,
+     "price_chg_20d": -0.01224,
+     "vol_ratio": 2.041,
+     "avg_vol_20": 2502727.0,
+     "avg_vol_60": 1226402.0,
+     "avg_turnover_20": 187148345.0,
      "range_20d": 0.07085,
-     "max_day_share": 0.3677,
-     "days_over_2x": 1
+     "max_day_share": 0.3645,
+     "days_over_2x": 2
     }
    ],
    "universe_source": "S&P500 + Nasdaq-100",
    "universe_count": 518,
    "warnings": [],
    "price_coverage": 518,
-   "elapsed_sec": 39.0
+   "elapsed_sec": 35.5
   }
  },
  "errors": [],
@@ -364,6 +364,6 @@
   "[US] Nasdaq-100 via _ndx_nasdaq_api: 101",
   "[US] universe 518",
   "[US] yfinance 518/518",
-  "[US] as_of 2026-11-30 scanned 516 (stale 1) hits 0 near 1"
+  "[US] as_of 2026-12-02 scanned 515 (stale 2) hits 0 near 1"
  ]
 }
