@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02T16:52:07Z",
- "generated_date_kst": "2026-12-03",
+ "generated_at_utc": "2026-12-03T21:02:10Z",
+ "generated_date_kst": "2026-12-04",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -10,7 +10,7 @@
  },
  "markets": {
   "KR": {
-   "as_of": "2026-12-01",
+   "as_of": "2026-12-02",
    "scanned": 350,
    "stale_excluded": 0,
    "hits": [
@@ -24,20 +24,19 @@
      "market": "KOSPI",
      "currency": "KRW",
      "yf": "034230.KS",
-     "as_of": "2026-12-01",
-     "window_start": "2026-11-04",
-     "close": 9740.0,
-     "base_close": 9940.0,
-     "price_chg_20d": -0.02012,
-     "vol_ratio": 3.381,
-     "avg_vol_20": 1212252.0,
-     "avg_vol_60": 358599.0,
-     "avg_turnover_20": 12922535770.0,
+     "as_of": "2026-12-02",
+     "window_start": "2026-11-05",
+     "close": 9570.0,
+     "base_close": 9690.0,
+     "price_chg_20d": -0.01238,
+     "vol_ratio": 3.593,
+     "avg_vol_20": 1276418.0,
+     "avg_vol_60": 355247.0,
+     "avg_turnover_20": 13534474530.0,
      "range_20d": 0.28465,
-     "max_day_share": 0.2215,
-     "days_over_2x": 11,
+     "max_day_share": 0.2104,
+     "days_over_2x": 12,
      "spark_close": [
-      9780.0,
       9990.0,
       10100.0,
       9840.0,
@@ -116,10 +115,10 @@
       11650.0,
       11770.0,
       11380.0,
-      9740.0
+      9740.0,
+      9570.0
      ],
      "spark_vol": [
-      556886.0,
       477620.0,
       348295.0,
       731020.0,
@@ -198,10 +197,10 @@
       709714.0,
       1053223.0,
       953133.0,
-      5370737.0
+      5370737.0,
+      1639104.0
      ],
      "spark_dates": [
-      "2026-08-05",
       "2026-08-06",
       "2026-08-07",
       "2026-08-10",
@@ -280,7 +279,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
      ]
     }
    ],
@@ -295,30 +295,53 @@
      "market": "KOSPI",
      "currency": "KRW",
      "yf": "004990.KS",
-     "as_of": "2026-12-01",
-     "window_start": "2026-11-04",
-     "close": 22350.0,
+     "as_of": "2026-12-02",
+     "window_start": "2026-11-05",
+     "close": 22800.0,
      "base_close": 22300.0,
-     "price_chg_20d": 0.00224,
-     "vol_ratio": 2.638,
-     "avg_vol_20": 302072.0,
-     "avg_vol_60": 114497.0,
-     "avg_turnover_20": 6675055502.0,
+     "price_chg_20d": 0.02242,
+     "vol_ratio": 2.699,
+     "avg_vol_20": 305435.0,
+     "avg_vol_60": 113171.0,
+     "avg_turnover_20": 6753961998.0,
      "range_20d": 0.11374,
-     "max_day_share": 0.6001,
+     "max_day_share": 0.5935,
      "days_over_2x": 2
+    },
+    {
+     "ticker": "030530",
+     "name": "원익홀딩스",
+     "sector": "",
+     "index": [
+      "KOSDAQ150"
+     ],
+     "market": "KOSDAQ",
+     "currency": "KRW",
+     "yf": "030530.KQ",
+     "as_of": "2026-12-02",
+     "window_start": "2026-11-05",
+     "close": 30750.0,
+     "base_close": 30100.0,
+     "price_chg_20d": 0.02159,
+     "vol_ratio": 2.178,
+     "avg_vol_20": 4700489.0,
+     "avg_vol_60": 2157850.0,
+     "avg_turnover_20": 147226972948.0,
+     "range_20d": 0.57143,
+     "max_day_share": 0.1196,
+     "days_over_2x": 10
     }
    ],
    "universe_source": "KRX 지수 구성종목 (pykrx)",
    "universe_count": 351,
    "warnings": [],
    "price_coverage": 351,
-   "elapsed_sec": 33.3
+   "elapsed_sec": 35.0
   },
   "US": {
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-03",
    "scanned": 515,
-   "stale_excluded": 2,
+   "stale_excluded": 1,
    "hits": [],
    "near": [
     {
@@ -331,25 +354,49 @@
      "market": "US",
      "currency": "USD",
      "yf": "REG",
-     "as_of": "2026-12-02",
-     "window_start": "2026-11-04",
-     "close": 74.25,
-     "base_close": 75.17,
-     "price_chg_20d": -0.01224,
-     "vol_ratio": 2.041,
-     "avg_vol_20": 2502727.0,
-     "avg_vol_60": 1226402.0,
-     "avg_turnover_20": 187148345.0,
+     "as_of": "2026-12-03",
+     "window_start": "2026-11-05",
+     "close": 75.05,
+     "base_close": 76.84,
+     "price_chg_20d": -0.0233,
+     "vol_ratio": 2.121,
+     "avg_vol_20": 2620232.0,
+     "avg_vol_60": 1235335.0,
+     "avg_turnover_20": 195801161.0,
      "range_20d": 0.07085,
-     "max_day_share": 0.3645,
-     "days_over_2x": 2
+     "max_day_share": 0.3482,
+     "days_over_2x": 1
+    },
+    {
+     "ticker": "AMD",
+     "name": "Advanced Micro Devices",
+     "sector": "Information Technology",
+     "index": [
+      "S&P500",
+      "NDX100"
+     ],
+     "market": "US",
+     "currency": "USD",
+     "yf": "AMD",
+     "as_of": "2026-12-03",
+     "window_start": "2026-11-05",
+     "close": 490.43,
+     "base_close": 488.78,
+     "price_chg_20d": 0.00338,
+     "vol_ratio": 2.113,
+     "avg_vol_20": 44914180.0,
+     "avg_vol_60": 21255933.0,
+     "avg_turnover_20": 21388157302.0,
+     "range_20d": 0.60367,
+     "max_day_share": 0.0798,
+     "days_over_2x": 12
     }
    ],
    "universe_source": "S&P500 + Nasdaq-100",
    "universe_count": 518,
    "warnings": [],
    "price_coverage": 518,
-   "elapsed_sec": 35.5
+   "elapsed_sec": 37.6
   }
  },
  "errors": [],
@@ -358,12 +405,12 @@
   "[KR] pykrx KOSPI200 201",
   "[KR] pykrx KOSDAQ150 150",
   "[KR] yfinance 351/351",
-  "[KR] as_of 2026-12-01 scanned 350 (stale 0) hits 1 near 1",
+  "[KR] as_of 2026-12-02 scanned 350 (stale 0) hits 1 near 2",
   "[US] S&P500 503",
   "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
   "[US] Nasdaq-100 via _ndx_nasdaq_api: 101",
   "[US] universe 518",
   "[US] yfinance 518/518",
-  "[US] as_of 2026-12-02 scanned 515 (stale 2) hits 0 near 1"
+  "[US] as_of 2026-12-03 scanned 515 (stale 1) hits 0 near 2"
  ]
 }
