@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-03T21:02:10Z",
+ "generated_at_utc": "2026-12-04T10:42:07Z",
  "generated_date_kst": "2026-12-04",
  "params": {
   "recent_days": 20,
@@ -10,7 +10,7 @@
  },
  "markets": {
   "KR": {
-   "as_of": "2026-12-02",
+   "as_of": "2026-12-04",
    "scanned": 350,
    "stale_excluded": 0,
    "hits": [
@@ -24,21 +24,19 @@
      "market": "KOSPI",
      "currency": "KRW",
      "yf": "034230.KS",
-     "as_of": "2026-12-02",
-     "window_start": "2026-11-05",
-     "close": 9570.0,
-     "base_close": 9690.0,
-     "price_chg_20d": -0.01238,
-     "vol_ratio": 3.593,
-     "avg_vol_20": 1276418.0,
-     "avg_vol_60": 355247.0,
-     "avg_turnover_20": 13534474530.0,
-     "range_20d": 0.28465,
-     "max_day_share": 0.2104,
-     "days_over_2x": 12,
+     "as_of": "2026-12-04",
+     "window_start": "2026-11-09",
+     "close": 9580.0,
+     "base_close": 9650.0,
+     "price_chg_20d": -0.00725,
+     "vol_ratio": 4.024,
+     "avg_vol_20": 1423455.0,
+     "avg_vol_60": 353749.0,
+     "avg_turnover_20": 14969409389.0,
+     "range_20d": 0.28055,
+     "max_day_share": 0.1887,
+     "days_over_2x": 15,
      "spark_close": [
-      9990.0,
-      10100.0,
       9840.0,
       9860.0,
       9900.0,
@@ -116,11 +114,11 @@
       11770.0,
       11380.0,
       9740.0,
-      9570.0
+      9570.0,
+      9840.0,
+      9580.0
      ],
      "spark_vol": [
-      477620.0,
-      348295.0,
       731020.0,
       611171.0,
       617343.0,
@@ -198,11 +196,11 @@
       1053223.0,
       953133.0,
       5370737.0,
-      1639104.0
+      1639104.0,
+      2646517.0,
+      1030219.0
      ],
      "spark_dates": [
-      "2026-08-06",
-      "2026-08-07",
       "2026-08-10",
       "2026-08-11",
       "2026-08-12",
@@ -280,7 +278,9 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
      ]
     }
    ],
@@ -295,17 +295,17 @@
      "market": "KOSPI",
      "currency": "KRW",
      "yf": "004990.KS",
-     "as_of": "2026-12-02",
-     "window_start": "2026-11-05",
-     "close": 22800.0,
-     "base_close": 22300.0,
-     "price_chg_20d": 0.02242,
-     "vol_ratio": 2.699,
-     "avg_vol_20": 305435.0,
-     "avg_vol_60": 113171.0,
-     "avg_turnover_20": 6753961998.0,
-     "range_20d": 0.11374,
-     "max_day_share": 0.5935,
+     "as_of": "2026-12-04",
+     "window_start": "2026-11-09",
+     "close": 22300.0,
+     "base_close": 22450.0,
+     "price_chg_20d": -0.00668,
+     "vol_ratio": 2.698,
+     "avg_vol_20": 304073.0,
+     "avg_vol_60": 112689.0,
+     "avg_turnover_20": 6721244550.0,
+     "range_20d": 0.09479,
+     "max_day_share": 0.5962,
      "days_over_2x": 2
     },
     {
@@ -318,29 +318,29 @@
      "market": "KOSDAQ",
      "currency": "KRW",
      "yf": "030530.KQ",
-     "as_of": "2026-12-02",
-     "window_start": "2026-11-05",
-     "close": 30750.0,
-     "base_close": 30100.0,
-     "price_chg_20d": 0.02159,
-     "vol_ratio": 2.178,
-     "avg_vol_20": 4700489.0,
-     "avg_vol_60": 2157850.0,
-     "avg_turnover_20": 147226972948.0,
-     "range_20d": 0.57143,
-     "max_day_share": 0.1196,
-     "days_over_2x": 10
+     "as_of": "2026-12-04",
+     "window_start": "2026-11-09",
+     "close": 27900.0,
+     "base_close": 28300.0,
+     "price_chg_20d": -0.01413,
+     "vol_ratio": 2.037,
+     "avg_vol_20": 4591380.0,
+     "avg_vol_60": 2253816.0,
+     "avg_turnover_20": 144740013308.0,
+     "range_20d": 0.375,
+     "max_day_share": 0.1224,
+     "days_over_2x": 9
     }
    ],
    "universe_source": "KRX 지수 구성종목 (pykrx)",
    "universe_count": 351,
    "warnings": [],
    "price_coverage": 351,
-   "elapsed_sec": 35.0
+   "elapsed_sec": 36.3
   },
   "US": {
    "as_of": "2026-12-03",
-   "scanned": 515,
+   "scanned": 514,
    "stale_excluded": 1,
    "hits": [],
    "near": [
@@ -359,12 +359,12 @@
      "close": 75.05,
      "base_close": 76.84,
      "price_chg_20d": -0.0233,
-     "vol_ratio": 2.121,
-     "avg_vol_20": 2620232.0,
+     "vol_ratio": 2.123,
+     "avg_vol_20": 2622800.0,
      "avg_vol_60": 1235335.0,
-     "avg_turnover_20": 195801161.0,
+     "avg_turnover_20": 195993856.0,
      "range_20d": 0.07085,
-     "max_day_share": 0.3482,
+     "max_day_share": 0.3478,
      "days_over_2x": 1
     },
     {
@@ -383,12 +383,12 @@
      "close": 490.43,
      "base_close": 488.78,
      "price_chg_20d": 0.00338,
-     "vol_ratio": 2.113,
-     "avg_vol_20": 44914180.0,
+     "vol_ratio": 2.116,
+     "avg_vol_20": 44971205.0,
      "avg_vol_60": 21255933.0,
-     "avg_turnover_20": 21388157302.0,
+     "avg_turnover_20": 21416123877.0,
      "range_20d": 0.60367,
-     "max_day_share": 0.0798,
+     "max_day_share": 0.0797,
      "days_over_2x": 12
     }
    ],
@@ -396,7 +396,7 @@
    "universe_count": 518,
    "warnings": [],
    "price_coverage": 518,
-   "elapsed_sec": 37.6
+   "elapsed_sec": 39.3
   }
  },
  "errors": [],
@@ -405,12 +405,12 @@
   "[KR] pykrx KOSPI200 201",
   "[KR] pykrx KOSDAQ150 150",
   "[KR] yfinance 351/351",
-  "[KR] as_of 2026-12-02 scanned 350 (stale 0) hits 1 near 2",
+  "[KR] as_of 2026-12-04 scanned 350 (stale 0) hits 1 near 2",
   "[US] S&P500 503",
   "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
   "[US] Nasdaq-100 via _ndx_nasdaq_api: 101",
   "[US] universe 518",
   "[US] yfinance 518/518",
-  "[US] as_of 2026-12-03 scanned 515 (stale 1) hits 0 near 2"
+  "[US] as_of 2026-12-03 scanned 514 (stale 1) hits 0 near 2"
  ]
 }
