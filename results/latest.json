@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-04T10:42:07Z",
- "generated_date_kst": "2026-12-04",
+ "generated_at_utc": "2026-12-05T02:56:39Z",
+ "generated_date_kst": "2026-12-05",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -29,12 +29,12 @@
      "close": 9580.0,
      "base_close": 9650.0,
      "price_chg_20d": -0.00725,
-     "vol_ratio": 4.024,
-     "avg_vol_20": 1423455.0,
+     "vol_ratio": 4.026,
+     "avg_vol_20": 1424323.0,
      "avg_vol_60": 353749.0,
-     "avg_turnover_20": 14969409389.0,
+     "avg_turnover_20": 14977720518.0,
      "range_20d": 0.28055,
-     "max_day_share": 0.1887,
+     "max_day_share": 0.1885,
      "days_over_2x": 15,
      "spark_close": [
       9840.0,
@@ -198,7 +198,7 @@
       5370737.0,
       1639104.0,
       2646517.0,
-      1030219.0
+      1047570.0
      ],
      "spark_dates": [
       "2026-08-10",
@@ -300,12 +300,12 @@
      "close": 22300.0,
      "base_close": 22450.0,
      "price_chg_20d": -0.00668,
-     "vol_ratio": 2.698,
-     "avg_vol_20": 304073.0,
+     "vol_ratio": 2.697,
+     "avg_vol_20": 303918.0,
      "avg_vol_60": 112689.0,
-     "avg_turnover_20": 6721244550.0,
+     "avg_turnover_20": 6717798085.0,
      "range_20d": 0.09479,
-     "max_day_share": 0.5962,
+     "max_day_share": 0.5965,
      "days_over_2x": 2
     },
     {
@@ -323,12 +323,12 @@
      "close": 27900.0,
      "base_close": 28300.0,
      "price_chg_20d": -0.01413,
-     "vol_ratio": 2.037,
-     "avg_vol_20": 4591380.0,
+     "vol_ratio": 2.039,
+     "avg_vol_20": 4595940.0,
      "avg_vol_60": 2253816.0,
-     "avg_turnover_20": 144740013308.0,
+     "avg_turnover_20": 144867249862.0,
      "range_20d": 0.375,
-     "max_day_share": 0.1224,
+     "max_day_share": 0.1223,
      "days_over_2x": 9
     }
    ],
@@ -336,12 +336,12 @@
    "universe_count": 351,
    "warnings": [],
    "price_coverage": 351,
-   "elapsed_sec": 36.3
+   "elapsed_sec": 40.7
   },
   "US": {
-   "as_of": "2026-12-03",
-   "scanned": 514,
-   "stale_excluded": 1,
+   "as_of": "2026-12-04",
+   "scanned": 515,
+   "stale_excluded": 0,
    "hits": [],
    "near": [
     {
@@ -354,49 +354,25 @@
      "market": "US",
      "currency": "USD",
      "yf": "REG",
-     "as_of": "2026-12-03",
-     "window_start": "2026-11-05",
-     "close": 75.05,
-     "base_close": 76.84,
-     "price_chg_20d": -0.0233,
-     "vol_ratio": 2.123,
-     "avg_vol_20": 2622800.0,
-     "avg_vol_60": 1235335.0,
-     "avg_turnover_20": 195993856.0,
-     "range_20d": 0.07085,
-     "max_day_share": 0.3478,
-     "days_over_2x": 1
-    },
-    {
-     "ticker": "AMD",
-     "name": "Advanced Micro Devices",
-     "sector": "Information Technology",
-     "index": [
-      "S&P500",
-      "NDX100"
-     ],
-     "market": "US",
-     "currency": "USD",
-     "yf": "AMD",
-     "as_of": "2026-12-03",
-     "window_start": "2026-11-05",
-     "close": 490.43,
-     "base_close": 488.78,
-     "price_chg_20d": 0.00338,
-     "vol_ratio": 2.116,
-     "avg_vol_20": 44971205.0,
-     "avg_vol_60": 21255933.0,
-     "avg_turnover_20": 21416123877.0,
-     "range_20d": 0.60367,
-     "max_day_share": 0.0797,
-     "days_over_2x": 12
+     "as_of": "2026-12-04",
+     "window_start": "2026-11-06",
+     "close": 76.22,
+     "base_close": 76.28,
+     "price_chg_20d": -0.00079,
+     "vol_ratio": 2.148,
+     "avg_vol_20": 2684910.0,
+     "avg_vol_60": 1249763.0,
+     "avg_turnover_20": 200722613.0,
+     "range_20d": 0.05712,
+     "max_day_share": 0.3398,
+     "days_over_2x": 2
     }
    ],
    "universe_source": "S&P500 + Nasdaq-100",
    "universe_count": 518,
    "warnings": [],
    "price_coverage": 518,
-   "elapsed_sec": 39.3
+   "elapsed_sec": 48.8
   }
  },
  "errors": [],
@@ -411,6 +387,6 @@
   "[US] Nasdaq-100 via _ndx_nasdaq_api: 101",
   "[US] universe 518",
   "[US] yfinance 518/518",
-  "[US] as_of 2026-12-03 scanned 514 (stale 1) hits 0 near 2"
+  "[US] as_of 2026-12-04 scanned 515 (stale 0) hits 0 near 1"
  ]
 }
