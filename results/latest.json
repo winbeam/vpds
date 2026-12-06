@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-05T02:56:39Z",
- "generated_date_kst": "2026-12-05",
+ "generated_at_utc": "2026-12-06T02:26:56Z",
+ "generated_date_kst": "2026-12-06",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -336,7 +336,7 @@
    "universe_count": 351,
    "warnings": [],
    "price_coverage": 351,
-   "elapsed_sec": 40.7
+   "elapsed_sec": 32.1
   },
   "US": {
    "as_of": "2026-12-04",
@@ -372,7 +372,7 @@
    "universe_count": 518,
    "warnings": [],
    "price_coverage": 518,
-   "elapsed_sec": 48.8
+   "elapsed_sec": 37.8
   }
  },
  "errors": [],
