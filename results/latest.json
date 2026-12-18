@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-17T01:49:54Z",
- "generated_date_kst": "2026-12-17",
+ "generated_at_utc": "2026-12-18T00:47:14Z",
+ "generated_date_kst": "2026-12-18",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -10,11 +10,34 @@
  },
  "markets": {
   "KR": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "scanned": 350,
    "stale_excluded": 0,
    "hits": [],
    "near": [
+    {
+     "ticker": "031330",
+     "name": "에스에이엠티",
+     "sector": "",
+     "index": [
+      "KOSDAQ150"
+     ],
+     "market": "KOSDAQ",
+     "currency": "KRW",
+     "yf": "031330.KQ",
+     "as_of": "2026-12-18",
+     "window_start": "2026-11-23",
+     "close": 7070.0,
+     "base_close": 7020.0,
+     "price_chg_20d": 0.00712,
+     "vol_ratio": 2.898,
+     "avg_vol_20": 1378686.0,
+     "avg_vol_60": 475789.0,
+     "avg_turnover_20": 10205000552.0,
+     "range_20d": 0.31905,
+     "max_day_share": 0.192,
+     "days_over_2x": 13
+    },
     {
      "ticker": "377300",
      "name": "카카오페이",
@@ -25,98 +48,103 @@
      "market": "KOSPI",
      "currency": "KRW",
      "yf": "377300.KS",
-     "as_of": "2026-12-17",
-     "window_start": "2026-11-20",
-     "close": 33700.0,
-     "base_close": 34300.0,
-     "price_chg_20d": -0.01749,
-     "vol_ratio": 2.669,
-     "avg_vol_20": 586286.0,
-     "avg_vol_60": 219626.0,
-     "avg_turnover_20": 21052925710.0,
+     "as_of": "2026-12-18",
+     "window_start": "2026-11-23",
+     "close": 33750.0,
+     "base_close": 33750.0,
+     "price_chg_20d": 0.0,
+     "vol_ratio": 2.896,
+     "avg_vol_20": 620504.0,
+     "avg_vol_60": 214256.0,
+     "avg_turnover_20": 22171126660.0,
      "range_20d": 0.34597,
-     "max_day_share": 0.5038,
+     "max_day_share": 0.4761,
      "days_over_2x": 5
     },
     {
-     "ticker": "347850",
-     "name": "디앤디파마텍",
+     "ticker": "083450",
+     "name": "GST",
      "sector": "",
      "index": [
       "KOSDAQ150"
      ],
      "market": "KOSDAQ",
      "currency": "KRW",
-     "yf": "347850.KQ",
-     "as_of": "2026-12-17",
-     "window_start": "2026-11-20",
-     "close": 36950.0,
-     "base_close": 37400.0,
-     "price_chg_20d": -0.01203,
-     "vol_ratio": 2.022,
-     "avg_vol_20": 1125699.0,
-     "avg_vol_60": 556679.0,
-     "avg_turnover_20": 41543000300.0,
-     "range_20d": 0.58913,
-     "max_day_share": 0.1402,
-     "days_over_2x": 7
+     "yf": "083450.KQ",
+     "as_of": "2026-12-18",
+     "window_start": "2026-11-23",
+     "close": 45800.0,
+     "base_close": 47200.0,
+     "price_chg_20d": -0.02966,
+     "vol_ratio": 2.272,
+     "avg_vol_20": 311660.0,
+     "avg_vol_60": 137169.0,
+     "avg_turnover_20": 14416947402.0,
+     "range_20d": 0.37435,
+     "max_day_share": 0.2428,
+     "days_over_2x": 6
     }
    ],
    "universe_source": "KRX 지수 구성종목 (pykrx)",
    "universe_count": 350,
    "warnings": [],
    "price_coverage": 350,
-   "elapsed_sec": 36.6
+   "elapsed_sec": 31.3
   },
   "US": {
-   "as_of": "2026-12-15",
-   "scanned": 517,
+   "as_of": "2026-12-17",
+   "scanned": 502,
    "stale_excluded": 0,
    "hits": [],
    "near": [
     {
-     "ticker": "FER",
-     "name": "Ferrovial N.V. Ordinary Shares",
-     "sector": "",
+     "ticker": "REG",
+     "name": "Regency Centers",
+     "sector": "Real Estate",
      "index": [
-      "NDX100"
+      "S&P500"
      ],
      "market": "US",
      "currency": "USD",
-     "yf": "FER",
-     "as_of": "2026-12-15",
-     "window_start": "2026-11-17",
-     "close": 61.15,
-     "base_close": 61.76,
-     "price_chg_20d": -0.00988,
-     "vol_ratio": 2.09,
-     "avg_vol_20": 4558925.0,
-     "avg_vol_60": 2181802.0,
-     "avg_turnover_20": 276145508.0,
-     "range_20d": 0.10251,
-     "max_day_share": 0.3486,
-     "days_over_2x": 1
+     "yf": "REG",
+     "as_of": "2026-12-17",
+     "window_start": "2026-11-19",
+     "close": 73.01,
+     "base_close": 74.3672,
+     "price_chg_20d": -0.01825,
+     "vol_ratio": 2.045,
+     "avg_vol_20": 2763473.0,
+     "avg_vol_60": 1351317.0,
+     "avg_turnover_20": 203395485.0,
+     "range_20d": 0.05369,
+     "max_day_share": 0.3301,
+     "days_over_2x": 2
     }
    ],
-   "universe_source": "S&P500 + Nasdaq-100",
-   "universe_count": 518,
-   "warnings": [],
-   "price_coverage": 518,
-   "elapsed_sec": 46.0
+   "universe_source": "S&P500 (Nasdaq-100 수집 실패)",
+   "universe_count": 503,
+   "warnings": [
+    "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
+   ],
+   "price_coverage": 503,
+   "elapsed_sec": 57.7
   }
  },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "US: Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
+ ],
  "log": [
   "[KR] pykrx KOSPI200 200",
   "[KR] pykrx KOSDAQ150 150",
   "[KR] yfinance 350/350",
-  "[KR] as_of 2026-12-17 scanned 350 (stale 0) hits 0 near 2",
+  "[KR] as_of 2026-12-18 scanned 350 (stale 0) hits 0 near 3",
   "[US] S&P500 503",
   "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
-  "[US] Nasdaq-100 via _ndx_nasdaq_api: 101",
-  "[US] universe 518",
-  "[US] yfinance 518/518",
-  "[US] as_of 2026-12-15 scanned 517 (stale 0) hits 0 near 1"
+  "[US] Nasdaq-100 _ndx_nasdaq_api failed: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)\"))",
+  "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
+  "[US] universe 503",
+  "[US] yfinance 503/503",
+  "[US] as_of 2026-12-17 scanned 502 (stale 0) hits 0 near 1"
  ]
 }
