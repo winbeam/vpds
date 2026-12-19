@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-19T00:41:04Z",
- "generated_date_kst": "2026-12-19",
+ "generated_at_utc": "2026-12-19T23:55:26Z",
+ "generated_date_kst": "2026-12-20",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -313,7 +313,7 @@
    "universe_count": 350,
    "warnings": [],
    "price_coverage": 350,
-   "elapsed_sec": 35.6
+   "elapsed_sec": 42.9
   },
   "US": {
    "as_of": "2026-12-18",
@@ -339,7 +339,7 @@
      "vol_ratio": 2.082,
      "avg_vol_20": 2835665.0,
      "avg_vol_60": 1362220.0,
-     "avg_turnover_20": 208608483.0,
+     "avg_turnover_20": 208608505.0,
      "range_20d": 0.05446,
      "max_day_share": 0.3217,
      "days_over_2x": 3
@@ -351,7 +351,7 @@
     "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
    ],
    "price_coverage": 503,
-   "elapsed_sec": 68.3
+   "elapsed_sec": 75.6
   }
  },
  "errors": [],
