@@ -1,0 +1,150 @@
+{
+ "generated_at_utc": "2026-12-22T02:44:50Z",
+ "generated_date_kst": "2026-12-22",
+ "params": {
+  "recent_days": 20,
+  "base_days": 60,
+  "vol_mult": 3.0,
+  "price_band": 0.03,
+  "near_vol_mult": 2.0
+ },
+ "markets": {
+  "KR": {
+   "as_of": "2026-12-22",
+   "scanned": 350,
+   "stale_excluded": 0,
+   "hits": [],
+   "near": [
+    {
+     "ticker": "031210",
+     "name": "서울보증보험",
+     "sector": "",
+     "index": [
+      "KOSPI200"
+     ],
+     "market": "KOSPI",
+     "currency": "KRW",
+     "yf": "031210.KS",
+     "as_of": "2026-12-22",
+     "window_start": "2026-11-25",
+     "close": 36850.0,
+     "base_close": 37000.0,
+     "price_chg_20d": -0.00405,
+     "vol_ratio": 2.563,
+     "avg_vol_20": 124258.0,
+     "avg_vol_60": 48477.0,
+     "avg_turnover_20": 4702701095.0,
+     "range_20d": 0.1769,
+     "max_day_share": 0.2511,
+     "days_over_2x": 6
+    },
+    {
+     "ticker": "031330",
+     "name": "에스에이엠티",
+     "sector": "",
+     "index": [
+      "KOSDAQ150"
+     ],
+     "market": "KOSDAQ",
+     "currency": "KRW",
+     "yf": "031330.KQ",
+     "as_of": "2026-12-22",
+     "window_start": "2026-11-25",
+     "close": 7270.0,
+     "base_close": 7370.0,
+     "price_chg_20d": -0.01357,
+     "vol_ratio": 2.419,
+     "avg_vol_20": 1268347.0,
+     "avg_vol_60": 524300.0,
+     "avg_turnover_20": 9466005360.0,
+     "range_20d": 0.25529,
+     "max_day_share": 0.2087,
+     "days_over_2x": 9
+    }
+   ],
+   "universe_source": "KRX 지수 구성종목 (pykrx)",
+   "universe_count": 350,
+   "warnings": [],
+   "price_coverage": 350,
+   "elapsed_sec": 27.7
+  },
+  "US": {
+   "as_of": "2026-12-21",
+   "scanned": 502,
+   "stale_excluded": 0,
+   "hits": [],
+   "near": [
+    {
+     "ticker": "ARE",
+     "name": "Alexandria Real Estate Equities",
+     "sector": "Real Estate",
+     "index": [
+      "S&P500"
+     ],
+     "market": "US",
+     "currency": "USD",
+     "yf": "ARE",
+     "as_of": "2026-12-21",
+     "window_start": "2026-11-23",
+     "close": 39.38,
+     "base_close": 40.2,
+     "price_chg_20d": -0.0204,
+     "vol_ratio": 2.603,
+     "avg_vol_20": 5601200.0,
+     "avg_vol_60": 2151527.0,
+     "avg_turnover_20": 219126476.0,
+     "range_20d": 0.18289,
+     "max_day_share": 0.4285,
+     "days_over_2x": 4
+    },
+    {
+     "ticker": "REG",
+     "name": "Regency Centers",
+     "sector": "Real Estate",
+     "index": [
+      "S&P500"
+     ],
+     "market": "US",
+     "currency": "USD",
+     "yf": "REG",
+     "as_of": "2026-12-21",
+     "window_start": "2026-11-23",
+     "close": 72.56,
+     "base_close": 72.8439,
+     "price_chg_20d": -0.0039,
+     "vol_ratio": 2.008,
+     "avg_vol_20": 2791285.0,
+     "avg_vol_60": 1390230.0,
+     "avg_turnover_20": 205355152.0,
+     "range_20d": 0.05446,
+     "max_day_share": 0.3268,
+     "days_over_2x": 3
+    }
+   ],
+   "universe_source": "S&P500 (Nasdaq-100 수집 실패)",
+   "universe_count": 503,
+   "warnings": [
+    "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
+   ],
+   "price_coverage": 503,
+   "elapsed_sec": 57.9
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "US: Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
+ ],
+ "log": [
+  "[KR] pykrx KOSPI200 200",
+  "[KR] pykrx KOSDAQ150 150",
+  "[KR] yfinance 350/350",
+  "[KR] as_of 2026-12-22 scanned 350 (stale 0) hits 0 near 2",
+  "[US] S&P500 503",
+  "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
+  "[US] Nasdaq-100 _ndx_nasdaq_api failed: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)\"))",
+  "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
+  "[US] universe 503",
+  "[US] yfinance 503/503",
+  "[US] as_of 2026-12-21 scanned 502 (stale 0) hits 0 near 2"
+ ]
+}

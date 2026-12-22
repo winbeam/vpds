@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-21T00:30:59Z",
- "generated_date_kst": "2026-12-21",
+ "generated_at_utc": "2026-12-22T02:44:50Z",
+ "generated_date_kst": "2026-12-22",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -10,7 +10,7 @@
  },
  "markets": {
   "KR": {
-   "as_of": "2026-12-21",
+   "as_of": "2026-12-22",
    "scanned": 350,
    "stale_excluded": 0,
    "hits": [],
@@ -25,55 +25,78 @@
      "market": "KOSPI",
      "currency": "KRW",
      "yf": "031210.KS",
-     "as_of": "2026-12-21",
-     "window_start": "2026-11-24",
-     "close": 36550.0,
-     "base_close": 37100.0,
-     "price_chg_20d": -0.01482,
-     "vol_ratio": 2.541,
-     "avg_vol_20": 125276.0,
-     "avg_vol_60": 49301.0,
-     "avg_turnover_20": 4740707790.0,
+     "as_of": "2026-12-22",
+     "window_start": "2026-11-25",
+     "close": 36850.0,
+     "base_close": 37000.0,
+     "price_chg_20d": -0.00405,
+     "vol_ratio": 2.563,
+     "avg_vol_20": 124258.0,
+     "avg_vol_60": 48477.0,
+     "avg_turnover_20": 4702701095.0,
      "range_20d": 0.1769,
-     "max_day_share": 0.2491,
+     "max_day_share": 0.2511,
      "days_over_2x": 6
     },
     {
-     "ticker": "083450",
-     "name": "GST",
+     "ticker": "031330",
+     "name": "에스에이엠티",
      "sector": "",
      "index": [
       "KOSDAQ150"
      ],
      "market": "KOSDAQ",
      "currency": "KRW",
-     "yf": "083450.KQ",
-     "as_of": "2026-12-21",
-     "window_start": "2026-11-24",
-     "close": 46350.0,
-     "base_close": 45000.0,
-     "price_chg_20d": 0.03,
-     "vol_ratio": 2.19,
-     "avg_vol_20": 303688.0,
-     "avg_vol_60": 138672.0,
-     "avg_turnover_20": 14060325722.0,
-     "range_20d": 0.37435,
-     "max_day_share": 0.2492,
-     "days_over_2x": 6
+     "yf": "031330.KQ",
+     "as_of": "2026-12-22",
+     "window_start": "2026-11-25",
+     "close": 7270.0,
+     "base_close": 7370.0,
+     "price_chg_20d": -0.01357,
+     "vol_ratio": 2.419,
+     "avg_vol_20": 1268347.0,
+     "avg_vol_60": 524300.0,
+     "avg_turnover_20": 9466005360.0,
+     "range_20d": 0.25529,
+     "max_day_share": 0.2087,
+     "days_over_2x": 9
     }
    ],
    "universe_source": "KRX 지수 구성종목 (pykrx)",
    "universe_count": 350,
    "warnings": [],
    "price_coverage": 350,
-   "elapsed_sec": 35.8
+   "elapsed_sec": 27.7
   },
   "US": {
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "scanned": 502,
    "stale_excluded": 0,
    "hits": [],
    "near": [
+    {
+     "ticker": "ARE",
+     "name": "Alexandria Real Estate Equities",
+     "sector": "Real Estate",
+     "index": [
+      "S&P500"
+     ],
+     "market": "US",
+     "currency": "USD",
+     "yf": "ARE",
+     "as_of": "2026-12-21",
+     "window_start": "2026-11-23",
+     "close": 39.38,
+     "base_close": 40.2,
+     "price_chg_20d": -0.0204,
+     "vol_ratio": 2.603,
+     "avg_vol_20": 5601200.0,
+     "avg_vol_60": 2151527.0,
+     "avg_turnover_20": 219126476.0,
+     "range_20d": 0.18289,
+     "max_day_share": 0.4285,
+     "days_over_2x": 4
+    },
     {
      "ticker": "REG",
      "name": "Regency Centers",
@@ -84,17 +107,17 @@
      "market": "US",
      "currency": "USD",
      "yf": "REG",
-     "as_of": "2026-12-18",
-     "window_start": "2026-11-20",
-     "close": 72.72,
-     "base_close": 73.2396,
-     "price_chg_20d": -0.00709,
-     "vol_ratio": 2.082,
-     "avg_vol_20": 2835665.0,
-     "avg_vol_60": 1362220.0,
-     "avg_turnover_20": 208608505.0,
+     "as_of": "2026-12-21",
+     "window_start": "2026-11-23",
+     "close": 72.56,
+     "base_close": 72.8439,
+     "price_chg_20d": -0.0039,
+     "vol_ratio": 2.008,
+     "avg_vol_20": 2791285.0,
+     "avg_vol_60": 1390230.0,
+     "avg_turnover_20": 205355152.0,
      "range_20d": 0.05446,
-     "max_day_share": 0.3217,
+     "max_day_share": 0.3268,
      "days_over_2x": 3
     }
    ],
@@ -104,7 +127,7 @@
     "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
    ],
    "price_coverage": 503,
-   "elapsed_sec": 57.6
+   "elapsed_sec": 57.9
   }
  },
  "errors": [],
@@ -115,13 +138,13 @@
   "[KR] pykrx KOSPI200 200",
   "[KR] pykrx KOSDAQ150 150",
   "[KR] yfinance 350/350",
-  "[KR] as_of 2026-12-21 scanned 350 (stale 0) hits 0 near 2",
+  "[KR] as_of 2026-12-22 scanned 350 (stale 0) hits 0 near 2",
   "[US] S&P500 503",
   "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
   "[US] Nasdaq-100 _ndx_nasdaq_api failed: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)\"))",
   "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
   "[US] universe 503",
   "[US] yfinance 503/503",
-  "[US] as_of 2026-12-18 scanned 502 (stale 0) hits 0 near 1"
+  "[US] as_of 2026-12-21 scanned 502 (stale 0) hits 0 near 2"
  ]
 }
