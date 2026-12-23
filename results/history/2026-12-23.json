@@ -1,0 +1,98 @@
+{
+ "generated_at_utc": "2026-12-23T01:28:53Z",
+ "generated_date_kst": "2026-12-23",
+ "params": {
+  "recent_days": 20,
+  "base_days": 60,
+  "vol_mult": 3.0,
+  "price_band": 0.03,
+  "near_vol_mult": 2.0
+ },
+ "markets": {
+  "KR": {
+   "error": "RuntimeError(\"all KR universe sources failed (last: RuntimeError('naver KOSPI 시총상위200 only 0'))\")",
+   "hits": [],
+   "near": []
+  },
+  "US": {
+   "as_of": "2026-12-21",
+   "scanned": 502,
+   "stale_excluded": 0,
+   "hits": [],
+   "near": [
+    {
+     "ticker": "ARE",
+     "name": "Alexandria Real Estate Equities",
+     "sector": "Real Estate",
+     "index": [
+      "S&P500"
+     ],
+     "market": "US",
+     "currency": "USD",
+     "yf": "ARE",
+     "as_of": "2026-12-21",
+     "window_start": "2026-11-23",
+     "close": 39.38,
+     "base_close": 40.2,
+     "price_chg_20d": -0.0204,
+     "vol_ratio": 2.603,
+     "avg_vol_20": 5601200.0,
+     "avg_vol_60": 2151527.0,
+     "avg_turnover_20": 219126476.0,
+     "range_20d": 0.18289,
+     "max_day_share": 0.4285,
+     "days_over_2x": 4
+    },
+    {
+     "ticker": "REG",
+     "name": "Regency Centers",
+     "sector": "Real Estate",
+     "index": [
+      "S&P500"
+     ],
+     "market": "US",
+     "currency": "USD",
+     "yf": "REG",
+     "as_of": "2026-12-21",
+     "window_start": "2026-11-23",
+     "close": 72.56,
+     "base_close": 72.8439,
+     "price_chg_20d": -0.0039,
+     "vol_ratio": 2.008,
+     "avg_vol_20": 2791285.0,
+     "avg_vol_60": 1390230.0,
+     "avg_turnover_20": 205355152.0,
+     "range_20d": 0.05446,
+     "max_day_share": 0.3268,
+     "days_over_2x": 3
+    }
+   ],
+   "universe_source": "S&P500 (Nasdaq-100 수집 실패)",
+   "universe_count": 503,
+   "warnings": [
+    "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
+   ],
+   "price_coverage": 503,
+   "elapsed_sec": 61.9
+  }
+ },
+ "errors": [
+  "KR: RuntimeError(\"all KR universe sources failed (last: RuntimeError('naver KOSPI 시총상위200 only 0'))\")"
+ ],
+ "warnings": [
+  "US: Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
+ ],
+ "log": [
+  "[KR] kr_universe_pykrx failed: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+  "[KR] kr_universe_marcap failed: HTTPError('404 Client Error: Not Found for url: https://raw.githubusercontent.com/FinanceData/marcap/master/data/marcap-2026.parquet')",
+  "[KR] naver page 1: HTTP 200, 100817 chars, 0 matches",
+  "[KR] kr_universe_naver failed: RuntimeError('naver KOSPI 시총상위200 only 0')",
+  "[US] S&P500 503",
+  "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
+  "[US] Nasdaq-100 _ndx_nasdaq_api failed: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)\"))",
+  "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
+  "[US] universe 503",
+  "[US] yfinance 503/503",
+  "[US] as_of 2026-12-21 scanned 502 (stale 0) hits 0 near 2"
+ ]
+}
