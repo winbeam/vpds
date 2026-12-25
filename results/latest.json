@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-24T01:34:48Z",
- "generated_date_kst": "2026-12-24",
+ "generated_at_utc": "2026-12-25T01:27:34Z",
+ "generated_date_kst": "2026-12-25",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -26,15 +26,15 @@
      "yf": "377300.KS",
      "as_of": "2026-12-24",
      "window_start": "2026-11-27",
-     "close": 33150.0,
+     "close": 32950.0,
      "base_close": 32250.0,
-     "price_chg_20d": 0.02791,
-     "vol_ratio": 3.288,
-     "avg_vol_20": 673260.0,
+     "price_chg_20d": 0.02171,
+     "vol_ratio": 3.346,
+     "avg_vol_20": 685259.0,
      "avg_vol_60": 204780.0,
-     "avg_turnover_20": 23922361728.0,
+     "avg_turnover_20": 24316517452.0,
      "range_20d": 0.33125,
-     "max_day_share": 0.4388,
+     "max_day_share": 0.4311,
      "days_over_2x": 8,
      "spark_close": [
       46450.0,
@@ -116,7 +116,7 @@
       33500.0,
       33350.0,
       33300.0,
-      33150.0
+      32950.0
      ],
      "spark_vol": [
       1074913.0,
@@ -198,7 +198,7 @@
       533576.0,
       448622.0,
       295757.0,
-      121462.0
+      361444.0
      ],
      "spark_dates": [
       "2026-08-31",
@@ -297,26 +297,49 @@
      "yf": "090710.KQ",
      "as_of": "2026-12-24",
      "window_start": "2026-11-27",
-     "close": 6690.0,
+     "close": 6660.0,
      "base_close": 6800.0,
-     "price_chg_20d": -0.01618,
-     "vol_ratio": 2.291,
-     "avg_vol_20": 4807655.0,
+     "price_chg_20d": -0.02059,
+     "vol_ratio": 2.31,
+     "avg_vol_20": 4847741.0,
      "avg_vol_60": 2098355.0,
-     "avg_turnover_20": 35400568052.0,
+     "avg_turnover_20": 35666581612.0,
      "range_20d": 0.25496,
-     "max_day_share": 0.1474,
+     "max_day_share": 0.1462,
      "days_over_2x": 7
+    },
+    {
+     "ticker": "347850",
+     "name": "디앤디파마텍",
+     "sector": "",
+     "index": [
+      "KOSDAQ150"
+     ],
+     "market": "KOSDAQ",
+     "currency": "KRW",
+     "yf": "347850.KQ",
+     "as_of": "2026-12-24",
+     "window_start": "2026-11-27",
+     "close": 37100.0,
+     "base_close": 36450.0,
+     "price_chg_20d": 0.01783,
+     "vol_ratio": 2.2,
+     "avg_vol_20": 1222448.0,
+     "avg_vol_60": 555559.0,
+     "avg_turnover_20": 46136019028.0,
+     "range_20d": 0.58913,
+     "max_day_share": 0.1291,
+     "days_over_2x": 8
     }
    ],
    "universe_source": "KRX 지수 구성종목 (pykrx)",
    "universe_count": 350,
    "warnings": [],
    "price_coverage": 350,
-   "elapsed_sec": 31.2
+   "elapsed_sec": 34.4
   },
   "US": {
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "scanned": 502,
    "stale_excluded": 0,
    "hits": [],
@@ -327,7 +350,7 @@
     "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
    ],
    "price_coverage": 503,
-   "elapsed_sec": 58.5
+   "elapsed_sec": 57.3
   }
  },
  "errors": [],
@@ -338,13 +361,13 @@
   "[KR] pykrx KOSPI200 200",
   "[KR] pykrx KOSDAQ150 150",
   "[KR] yfinance 350/350",
-  "[KR] as_of 2026-12-24 scanned 350 (stale 0) hits 1 near 1",
+  "[KR] as_of 2026-12-24 scanned 350 (stale 0) hits 1 near 2",
   "[US] S&P500 503",
   "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
   "[US] Nasdaq-100 _ndx_nasdaq_api failed: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)\"))",
   "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
   "[US] universe 503",
   "[US] yfinance 503/503",
-  "[US] as_of 2026-12-22 scanned 502 (stale 0) hits 0 near 0"
+  "[US] as_of 2026-12-23 scanned 502 (stale 0) hits 0 near 0"
  ]
 }
