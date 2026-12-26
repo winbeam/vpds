@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T01:27:34Z",
- "generated_date_kst": "2026-12-25",
+ "generated_at_utc": "2026-12-26T01:20:51Z",
+ "generated_date_kst": "2026-12-26",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -336,10 +336,10 @@
    "universe_count": 350,
    "warnings": [],
    "price_coverage": 350,
-   "elapsed_sec": 34.4
+   "elapsed_sec": 38.7
   },
   "US": {
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-24",
    "scanned": 502,
    "stale_excluded": 0,
    "hits": [],
@@ -350,7 +350,7 @@
     "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
    ],
    "price_coverage": 503,
-   "elapsed_sec": 57.3
+   "elapsed_sec": 63.0
   }
  },
  "errors": [],
@@ -368,6 +368,6 @@
   "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
   "[US] universe 503",
   "[US] yfinance 503/503",
-  "[US] as_of 2026-12-23 scanned 502 (stale 0) hits 0 near 0"
+  "[US] as_of 2026-12-24 scanned 502 (stale 0) hits 0 near 0"
  ]
 }
