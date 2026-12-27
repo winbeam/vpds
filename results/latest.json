@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-26T01:20:51Z",
- "generated_date_kst": "2026-12-26",
+ "generated_at_utc": "2026-12-27T00:56:43Z",
+ "generated_date_kst": "2026-12-27",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -336,7 +336,7 @@
    "universe_count": 350,
    "warnings": [],
    "price_coverage": 350,
-   "elapsed_sec": 38.7
+   "elapsed_sec": 40.5
   },
   "US": {
    "as_of": "2026-12-24",
@@ -350,7 +350,7 @@
     "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
    ],
    "price_coverage": 503,
-   "elapsed_sec": 63.0
+   "elapsed_sec": 62.2
   }
  },
  "errors": [],
