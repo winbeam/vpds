@@ -1,0 +1,150 @@
+{
+ "generated_at_utc": "2026-12-29T03:46:52Z",
+ "generated_date_kst": "2026-12-29",
+ "params": {
+  "recent_days": 20,
+  "base_days": 60,
+  "vol_mult": 3.0,
+  "price_band": 0.03,
+  "near_vol_mult": 2.0
+ },
+ "markets": {
+  "KR": {
+   "as_of": "2026-12-29",
+   "scanned": 350,
+   "stale_excluded": 0,
+   "hits": [],
+   "near": [
+    {
+     "ticker": "0009K0",
+     "name": "에임드바이오",
+     "sector": "",
+     "index": [
+      "KOSDAQ150"
+     ],
+     "market": "KOSDAQ",
+     "currency": "KRW",
+     "yf": "0009K0.KQ",
+     "as_of": "2026-12-29",
+     "window_start": "2026-12-01",
+     "close": 19350.0,
+     "base_close": 19010.0,
+     "price_chg_20d": 0.01789,
+     "vol_ratio": 2.637,
+     "avg_vol_20": 418601.0,
+     "avg_vol_60": 158748.0,
+     "avg_turnover_20": 7570019809.0,
+     "range_20d": 0.21101,
+     "max_day_share": 0.1425,
+     "days_over_2x": 11
+    },
+    {
+     "ticker": "031210",
+     "name": "서울보증보험",
+     "sector": "",
+     "index": [
+      "KOSPI200"
+     ],
+     "market": "KOSPI",
+     "currency": "KRW",
+     "yf": "031210.KS",
+     "as_of": "2026-12-29",
+     "window_start": "2026-12-01",
+     "close": 36850.0,
+     "base_close": 37800.0,
+     "price_chg_20d": -0.02513,
+     "vol_ratio": 2.429,
+     "avg_vol_20": 122961.0,
+     "avg_vol_60": 50623.0,
+     "avg_turnover_20": 4659959122.0,
+     "range_20d": 0.1769,
+     "max_day_share": 0.2538,
+     "days_over_2x": 6
+    },
+    {
+     "ticker": "281740",
+     "name": "레이크머티리얼즈",
+     "sector": "",
+     "index": [
+      "KOSDAQ150"
+     ],
+     "market": "KOSDAQ",
+     "currency": "KRW",
+     "yf": "281740.KQ",
+     "as_of": "2026-12-29",
+     "window_start": "2026-12-01",
+     "close": 13380.0,
+     "base_close": 13100.0,
+     "price_chg_20d": 0.02137,
+     "vol_ratio": 2.053,
+     "avg_vol_20": 1031997.0,
+     "avg_vol_60": 502622.0,
+     "avg_turnover_20": 13496187997.0,
+     "range_20d": 0.4239,
+     "max_day_share": 0.1558,
+     "days_over_2x": 7
+    }
+   ],
+   "universe_source": "KRX 지수 구성종목 (pykrx)",
+   "universe_count": 350,
+   "warnings": [],
+   "price_coverage": 350,
+   "elapsed_sec": 38.6
+  },
+  "US": {
+   "as_of": "2026-12-28",
+   "scanned": 502,
+   "stale_excluded": 0,
+   "hits": [],
+   "near": [
+    {
+     "ticker": "LNG",
+     "name": "Cheniere Energy",
+     "sector": "Energy",
+     "index": [
+      "S&P500"
+     ],
+     "market": "US",
+     "currency": "USD",
+     "yf": "LNG",
+     "as_of": "2026-12-28",
+     "window_start": "2026-11-30",
+     "close": 314.16,
+     "base_close": 305.04,
+     "price_chg_20d": 0.0299,
+     "vol_ratio": 2.49,
+     "avg_vol_20": 5114325.0,
+     "avg_vol_60": 2053902.0,
+     "avg_turnover_20": 1589895728.0,
+     "range_20d": 0.10245,
+     "max_day_share": 0.4816,
+     "days_over_2x": 2
+    }
+   ],
+   "universe_source": "S&P500 (Nasdaq-100 수집 실패)",
+   "universe_count": 503,
+   "warnings": [
+    "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
+   ],
+   "price_coverage": 503,
+   "elapsed_sec": 57.7
+  }
+ },
+ "errors": [],
+ "warnings": [
+  "US: Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
+ ],
+ "log": [
+  "[KR] pykrx KOSPI200 200",
+  "[KR] pykrx KOSDAQ150 150",
+  "[KR] yfinance 350/350",
+  "[KR] as_of 2026-12-29 scanned 350 (stale 0) hits 0 near 3",
+  "[US] S&P500 503",
+  "[US] Nasdaq-100 _ndx_wiki failed: RuntimeError('Wikipedia Nasdaq-100 page has no components table')",
+  "[US] Nasdaq-100 _ndx_nasdaq_api failed: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)\"))",
+  "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
+  "[US] universe 503",
+  "[US] yfinance 503/503",
+  "[US] as_of 2026-12-28 scanned 502 (stale 0) hits 0 near 1"
+ ]
+}
