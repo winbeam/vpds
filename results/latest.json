@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-30T01:56:36Z",
- "generated_date_kst": "2026-12-30",
+ "generated_at_utc": "2026-12-31T01:46:17Z",
+ "generated_date_kst": "2026-12-31",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -26,16 +26,16 @@
      "yf": "377300.KS",
      "as_of": "2026-12-30",
      "window_start": "2026-12-02",
-     "close": 33750.0,
+     "close": 33600.0,
      "base_close": 34300.0,
-     "price_chg_20d": -0.01603,
-     "vol_ratio": 3.809,
-     "avg_vol_20": 712486.0,
+     "price_chg_20d": -0.02041,
+     "vol_ratio": 3.88,
+     "avg_vol_20": 725729.0,
      "avg_vol_60": 187054.0,
-     "avg_turnover_20": 25179461930.0,
+     "avg_turnover_20": 25622143108.0,
      "range_20d": 0.34173,
-     "max_day_share": 0.4146,
-     "days_over_2x": 9,
+     "max_day_share": 0.407,
+     "days_over_2x": 10,
      "spark_close": [
       44800.0,
       47300.0,
@@ -116,7 +116,7 @@
       32950.0,
       32150.0,
       32600.0,
-      33750.0
+      33600.0
      ],
      "spark_vol": [
       205004.0,
@@ -198,7 +198,7 @@
       361444.0,
       356754.0,
       332084.0,
-      303811.0
+      568668.0
      ],
      "spark_dates": [
       "2026-09-03",
@@ -297,15 +297,15 @@
      "yf": "115180.KQ",
      "as_of": "2026-12-30",
      "window_start": "2026-12-02",
-     "close": 17910.0,
+     "close": 18400.0,
      "base_close": 18000.0,
-     "price_chg_20d": -0.005,
-     "vol_ratio": 2.528,
-     "avg_vol_20": 578660.0,
+     "price_chg_20d": 0.02222,
+     "vol_ratio": 2.559,
+     "avg_vol_20": 585846.0,
      "avg_vol_60": 228903.0,
-     "avg_turnover_20": 11842045038.0,
+     "avg_turnover_20": 11976277596.0,
      "range_20d": 0.42177,
-     "max_day_share": 0.3,
+     "max_day_share": 0.2963,
      "days_over_2x": 8
     }
    ],
@@ -313,10 +313,10 @@
    "universe_count": 350,
    "warnings": [],
    "price_coverage": 350,
-   "elapsed_sec": 45.1
+   "elapsed_sec": 39.6
   },
   "US": {
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "scanned": 502,
    "stale_excluded": 0,
    "hits": [],
@@ -331,17 +331,17 @@
      "market": "US",
      "currency": "USD",
      "yf": "LNG",
-     "as_of": "2026-12-28",
-     "window_start": "2026-11-30",
-     "close": 314.16,
-     "base_close": 305.04,
-     "price_chg_20d": 0.0299,
-     "vol_ratio": 2.49,
-     "avg_vol_20": 5114325.0,
-     "avg_vol_60": 2053902.0,
-     "avg_turnover_20": 1589895728.0,
+     "as_of": "2026-12-29",
+     "window_start": "2026-12-01",
+     "close": 318.12,
+     "base_close": 311.16,
+     "price_chg_20d": 0.02237,
+     "vol_ratio": 2.421,
+     "avg_vol_20": 5005450.0,
+     "avg_vol_60": 2067680.0,
+     "avg_turnover_20": 1556400599.0,
      "range_20d": 0.10245,
-     "max_day_share": 0.4816,
+     "max_day_share": 0.4921,
      "days_over_2x": 2
     }
    ],
@@ -351,7 +351,7 @@
     "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
    ],
    "price_coverage": 503,
-   "elapsed_sec": 64.7
+   "elapsed_sec": 64.6
   }
  },
  "errors": [],
@@ -369,6 +369,6 @@
   "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
   "[US] universe 503",
   "[US] yfinance 503/503",
-  "[US] as_of 2026-12-28 scanned 502 (stale 0) hits 0 near 1"
+  "[US] as_of 2026-12-29 scanned 502 (stale 0) hits 0 near 1"
  ]
 }
