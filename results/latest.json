@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T01:46:17Z",
- "generated_date_kst": "2026-12-31",
+ "generated_at_utc": "2027-01-01T01:56:49Z",
+ "generated_date_kst": "2027-01-01",
  "params": {
   "recent_days": 20,
   "base_days": 60,
@@ -313,10 +313,10 @@
    "universe_count": 350,
    "warnings": [],
    "price_coverage": 350,
-   "elapsed_sec": 39.6
+   "elapsed_sec": 49.2
   },
   "US": {
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "scanned": 502,
    "stale_excluded": 0,
    "hits": [],
@@ -331,17 +331,17 @@
      "market": "US",
      "currency": "USD",
      "yf": "LNG",
-     "as_of": "2026-12-29",
-     "window_start": "2026-12-01",
-     "close": 318.12,
-     "base_close": 311.16,
-     "price_chg_20d": 0.02237,
-     "vol_ratio": 2.421,
-     "avg_vol_20": 5005450.0,
-     "avg_vol_60": 2067680.0,
-     "avg_turnover_20": 1556400599.0,
+     "as_of": "2026-12-30",
+     "window_start": "2026-12-02",
+     "close": 317.86,
+     "base_close": 320.22,
+     "price_chg_20d": -0.00737,
+     "vol_ratio": 2.432,
+     "avg_vol_20": 4989625.0,
+     "avg_vol_60": 2051757.0,
+     "avg_turnover_20": 1551127407.0,
      "range_20d": 0.10245,
-     "max_day_share": 0.4921,
+     "max_day_share": 0.4937,
      "days_over_2x": 2
     }
    ],
@@ -351,7 +351,7 @@
     "Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다"
    ],
    "price_coverage": 503,
-   "elapsed_sec": 64.6
+   "elapsed_sec": 76.1
   }
  },
  "errors": [],
@@ -369,6 +369,6 @@
   "[US] WARNING Nasdaq-100 구성종목을 가져오지 못해 S&P500만 스캔했습니다",
   "[US] universe 503",
   "[US] yfinance 503/503",
-  "[US] as_of 2026-12-29 scanned 502 (stale 0) hits 0 near 1"
+  "[US] as_of 2026-12-30 scanned 502 (stale 0) hits 0 near 1"
  ]
 }
